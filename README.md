@@ -1,6 +1,3 @@
-# llm-sentiment-prompt-study
-A qualitative study of six LLM sentiment-analysis runs across a customer complaint, a photography tutorial, and a cricket celebration. Compares how prompt wording, roles, and temperature affect labels and explanations.
-
 # How Do Prompts Shape LLM Sentiment Analysis?
 
 Can a language model distinguish an encouraging writing style from a positive opinion? This project explores that question through six sentiment-analysis runs on three texts. A fitness-centre complaint and a celebratory cricket post express clear attitudes. A photography tutorial presents a harder case because advice can sound enthusiastic even when its main purpose is to instruct.
